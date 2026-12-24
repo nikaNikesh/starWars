@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/statWars/static/css/main.d5c0636a.chunk.css",
-    "main.js": "/statWars/static/js/main.19f878e3.chunk.js",
-    "main.js.map": "/statWars/static/js/main.19f878e3.chunk.js.map",
-    "runtime~main.js": "/statWars/static/js/runtime~main.cf8b420d.js",
-    "runtime~main.js.map": "/statWars/static/js/runtime~main.cf8b420d.js.map",
-    "static/js/2.ed9336cc.chunk.js": "/statWars/static/js/2.ed9336cc.chunk.js",
-    "static/js/2.ed9336cc.chunk.js.map": "/statWars/static/js/2.ed9336cc.chunk.js.map",
-    "index.html": "/statWars/index.html",
-    "precache-manifest.1c1b4ade007f7746d45c8aa72403278d.js": "/statWars/precache-manifest.1c1b4ade007f7746d45c8aa72403278d.js",
-    "service-worker.js": "/statWars/service-worker.js",
-    "static/css/main.d5c0636a.chunk.css.map": "/statWars/static/css/main.d5c0636a.chunk.css.map",
-    "static/media/error.jpg": "/statWars/static/media/error.049ffa11.jpg"
+    "main.css": "/starWars/static/css/main.d5c0636a.chunk.css",
+    "main.js": "/starWars/static/js/main.19f878e3.chunk.js",
+    "main.js.map": "/starWars/static/js/main.19f878e3.chunk.js.map",
+    "runtime~main.js": "/starWars/static/js/runtime~main.684e5077.js",
+    "runtime~main.js.map": "/starWars/static/js/runtime~main.684e5077.js.map",
+    "static/js/2.ed9336cc.chunk.js": "/starWars/static/js/2.ed9336cc.chunk.js",
+    "static/js/2.ed9336cc.chunk.js.map": "/starWars/static/js/2.ed9336cc.chunk.js.map",
+    "index.html": "/starWars/index.html",
+    "precache-manifest.89c7e292448a35003205e7955b7942f0.js": "/starWars/precache-manifest.89c7e292448a35003205e7955b7942f0.js",
+    "service-worker.js": "/starWars/service-worker.js",
+    "static/css/main.d5c0636a.chunk.css.map": "/starWars/static/css/main.d5c0636a.chunk.css.map",
+    "static/media/error.jpg": "/starWars/static/media/error.049ffa11.jpg"
   }
 }
